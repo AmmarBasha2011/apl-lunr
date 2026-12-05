@@ -1,0 +1,20 @@
+{
+  "name": "lunr",
+  "package": "lunr",
+  "version": "1.0.0",
+  "title": "مكتبة lunr — مكتبة lunr للغة APL للغة APL",
+  "description": "مكتبة lunr للغة APL. كلمات عربية للغة APL تلف حزمة lunr.",
+  "entry": "lunr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lunr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lunr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lunr"
+}
